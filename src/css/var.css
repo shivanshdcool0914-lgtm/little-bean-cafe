@@ -1,0 +1,172 @@
+
+/* ==================================================
+   BRAND COLORS
+================================================== */
+
+:root {
+    /* Primary */
+    --primary-color: #6F4E37;
+    --primary-dark: #513725;
+    --primary-light: #8B6B50;
+
+    /* Secondary */
+    --secondary-color: #A3B18A;
+    --secondary-dark: #78866B;
+    --secondary-light: #C5D0B3;
+
+    /* Accent */
+    --accent-color: #DDA15E;
+    --accent-dark: #BD8140;
+    --accent-light: #F0C995;
+}
+
+
+/* ==================================================
+   BACKGROUND COLORS
+================================================== */
+
+:root {
+    --background-color: #FAF7F0;
+    --surface-color: #FFFFFF;
+    --surface-alt: #F3EDE3;
+
+    --header-background: #FFFFFF;
+    --footer-background: #33251F;
+
+    --overlay-color: rgba(51, 37, 31, 0.55);
+}
+
+
+/* ==================================================
+   TEXT COLORS
+================================================== */
+
+:root {
+    --text-color: #33251F;
+    --heading-color: #493323;
+    --muted-color: #89796D;
+
+    --text-light: #FFFFFF;
+    --text-on-primary: #FFFFFF;
+    --text-on-secondary: #253020;
+}
+
+
+/* ==================================================
+   BUTTON COLORS
+================================================== */
+
+:root {
+    --button-primary-bg: #6F4E37;
+    --button-primary-hover: #513725;
+
+    --button-secondary-bg: #A3B18A;
+    --button-secondary-hover: #78866B;
+
+    --button-accent-bg: #DDA15E;
+    --button-accent-hover: #BD8140;
+
+    --button-disabled-bg: #D6CCC1;
+}
+
+
+/* ==================================================
+   BORDER COLORS
+================================================== */
+
+:root {
+    --border-color: #E8DED2;
+    --border-dark: #CBB9A6;
+    --border-light: #F2EBE3;
+
+    --focus-color: #A3B18A;
+}
+
+
+/* ==================================================
+   STATUS COLORS
+================================================== */
+
+:root {
+    --success-color: #547A46;
+    --success-bg: #EAF2E5;
+
+    --warning-color: #A66A22;
+    --warning-bg: #FFF2DC;
+
+    --danger-color: #B64C42;
+    --danger-bg: #FBEAE7;
+
+    --info-color: #557B8C;
+    --info-bg: #E8F1F4;
+}
+
+
+/* ==================================================
+   SPECIAL COLORS
+================================================== */
+
+:root {
+    --rating-color: #E5A832;
+    --price-color: #547A46;
+    --sale-color: #B64C42;
+
+    --link-color: #6F4E37;
+    --link-hover-color: #A66A3F;
+
+    --selection-color: #DDA15E;
+    --selection-text: #33251F;
+}
+
+
+/* ==================================================
+   TYPOGRAPHY
+================================================== */
+
+:root {
+    --font-primary: "Poppins", sans-serif;
+    --font-heading: "Playfair Display", serif;
+
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.5rem;
+    --font-size-2xl: 2rem;
+    --font-size-3xl: 3rem;
+}
+
+
+/* ==================================================
+   BORDER RADIUS
+================================================== */
+
+:root {
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-pill: 50rem;
+}
+
+
+/* ==================================================
+   SHADOWS
+================================================== */
+
+:root {
+    --shadow-sm: 0 2px 6px rgba(51, 37, 31, 0.08);
+    --shadow-md: 0 5px 15px rgba(51, 37, 31, 0.12);
+    --shadow-lg: 0 10px 30px rgba(51, 37, 31, 0.16);
+}
+
+
+/* ==================================================
+   TRANSITIONS
+================================================== */
+
+:root {
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}

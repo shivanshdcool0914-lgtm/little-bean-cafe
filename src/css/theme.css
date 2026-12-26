@@ -1,0 +1,193 @@
+
+/* ==================================================
+   DARK THEME
+================================================== */
+
+[data-theme="dark"] {
+
+    /* ==================================================
+       BRAND COLORS
+    ================================================== */
+
+    --primary-color: #B08968;
+    --primary-dark: #8D6E53;
+    --primary-light: #C6A487;
+
+    --secondary-color: #879B73;
+    --secondary-dark: #71845F;
+    --secondary-light: #A7B995;
+
+    --accent-color: #E0AD70;
+    --accent-dark: #BD8950;
+    --accent-light: #F0C995;
+
+
+    /* ==================================================
+       BACKGROUND COLORS
+    ================================================== */
+
+    --background-color: #1E1B18;
+    --surface-color: #2A2521;
+    --surface-alt: #342D27;
+
+    --header-background: #25201C;
+    --footer-background: #151210;
+
+    --overlay-color: rgba(0, 0, 0, 0.70);
+
+
+    /* ==================================================
+       TEXT COLORS
+    ================================================== */
+
+    --text-color: #EDE5DC;
+    --heading-color: #F5E8D8;
+    --muted-color: #B8A99B;
+
+    --text-light: #FFFFFF;
+    --text-on-primary: #1E1B18;
+    --text-on-secondary: #1E1B18;
+
+
+    /* ==================================================
+       BUTTON COLORS
+    ================================================== */
+
+    --button-primary-bg: #B08968;
+    --button-primary-hover: #C6A487;
+
+    --button-secondary-bg: #879B73;
+    --button-secondary-hover: #A7B995;
+
+    --button-accent-bg: #E0AD70;
+    --button-accent-hover: #F0C995;
+
+    --button-disabled-bg: #51473E;
+
+
+    /* ==================================================
+       BORDER COLORS
+    ================================================== */
+
+    --border-color: #493D33;
+    --border-dark: #635344;
+    --border-light: #3B332C;
+
+    --focus-color: #A7B995;
+
+
+    /* ==================================================
+       STATUS COLORS
+    ================================================== */
+
+    --success-color: #A4C98D;
+    --success-bg: #293B27;
+
+    --warning-color: #E9BB72;
+    --warning-bg: #403321;
+
+    --danger-color: #E58D83;
+    --danger-bg: #432724;
+
+    --info-color: #8FC0D1;
+    --info-bg: #263940;
+
+
+    /* ==================================================
+       SPECIAL COLORS
+    ================================================== */
+
+    --rating-color: #F0BC55;
+    --price-color: #A4C98D;
+    --sale-color: #E58D83;
+
+    --link-color: #DDB58D;
+    --link-hover-color: #F0C995;
+
+    --selection-color: #A8794F;
+    --selection-text: #FFFFFF;
+
+
+    /* ==================================================
+       SHADOWS
+    ================================================== */
+
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.20);
+    --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.30);
+    --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.40);
+}
+
+
+/* ==================================================
+   THEME TRANSITIONS
+================================================== */
+
+body,
+nav,
+section,
+footer,
+.card,
+.modal-content,
+.form-control,
+.form-select,
+.btn {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* ==================================================
+   LINK UNAVAILABLE MODAL
+================================================== */
+
+#linkUnavailableModal .modal-content {
+    color: var(--text-color);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+/* MODAL HEADER */
+
+#linkUnavailableModal .modal-header {
+    color: var(--heading-color);
+    background-color: var(--surface-alt);
+    border-bottom: 1px solid var(--border-color);
+}
+
+#linkUnavailableModal .modal-title {
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+#linkUnavailableModal .modal-title i {
+    color: var(--accent-color);
+}
+
+/* CLOSE BUTTON */
+
+[data-theme="dark"] #linkUnavailableModal .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* MODAL BODY */
+
+#linkUnavailableModal .modal-body {
+    color: var(--text-color);
+    background-color: var(--surface-color);
+}
+
+#linkUnavailableModal .modal-body > i {
+    color: var(--accent-color);
+}
+
+/* MODAL FOOTER */
+
+#linkUnavailableModal .modal-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}

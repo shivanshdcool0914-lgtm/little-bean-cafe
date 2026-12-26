@@ -1,0 +1,188 @@
+/* ==================================================
+   NOTIFICATIONS
+================================================== */
+
+/* ==================================================
+   TOAST CONTAINER
+================================================== */
+
+#notification-container {
+    z-index: 1090;
+    width: min(380px, calc(100% - 24px));
+}
+
+
+/* ==================================================
+   TOAST BASE
+================================================== */
+
+.notification-toast {
+    width: 100%;
+    color: var(--text-color);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+
+/* ==================================================
+   TOAST HEADER
+================================================== */
+
+.notification-toast .toast-header {
+    color: var(--heading-color);
+    background-color: var(--surface-alt);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 15px;
+}
+
+.notification-toast .toast-header i {
+    font-size: 1.1rem;
+}
+
+.notification-toast .toast-header strong {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.notification-toast .btn-close {
+    box-shadow: none;
+}
+
+
+/* ==================================================
+   TOAST BODY
+================================================== */
+
+.notification-toast .toast-body {
+    padding: 15px;
+    color: var(--text-color);
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+}
+
+
+/* ==================================================
+   NOTIFICATION TYPES
+================================================== */
+
+/* Success */
+.notification-success {
+    border-left: 4px solid var(--success-color);
+}
+
+.notification-success .toast-header i {
+    color: var(--success-color);
+}
+
+/* Error */
+.notification-error {
+    border-left: 4px solid var(--danger-color);
+}
+
+.notification-error .toast-header i {
+    color: var(--danger-color);
+}
+
+/* Warning */
+.notification-warning {
+    border-left: 4px solid var(--warning-color);
+}
+
+.notification-warning .toast-header i {
+    color: var(--warning-color);
+}
+
+/* Information */
+.notification-info {
+    border-left: 4px solid var(--info-color);
+}
+
+.notification-info .toast-header i {
+    color: var(--info-color);
+}
+
+
+/* ==================================================
+   DARK THEME
+================================================== */
+
+[data-theme="dark"] .notification-toast .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 576px) {
+
+    #notification-container {
+        right: 0;
+        left: 0;
+        margin: 0 auto;
+        padding: 12px;
+    }
+
+}
+
+
+
+
+/* ==================================================
+   NOTIFICATION ANIMATIONS
+================================================== */
+
+@keyframes notificationSlideIn {
+    from {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes notificationSlideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(120%);
+        opacity: 0;
+    }
+}
+
+/* Initial State */
+.notification-toast {
+    opacity: 0;
+    transform: translateX(120%);
+}
+
+/* Slide In */
+.notification-toast.notification-visible {
+    animation: notificationSlideIn 0.4s ease forwards;
+}
+
+/* Slide Out */
+.notification-toast.notification-exiting {
+    animation: notificationSlideOut 0.4s ease forwards;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .notification-toast.notification-visible,
+    .notification-toast.notification-exiting {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}

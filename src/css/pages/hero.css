@@ -1,0 +1,251 @@
+
+/* ==================================================
+   HERO SECTION
+================================================== */
+
+.hero-section {
+    padding: 90px 0;
+    background-color: var(--background-color);
+    overflow: hidden;
+}
+
+
+/* ==================================================
+   HERO CONTENT
+================================================== */
+
+/* Content Container */
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Badge */
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 16px;
+    margin-bottom: 24px;
+
+    background-color: var(--secondary-light);
+    color: var(--primary-dark);
+
+    border-radius: var(--radius-pill);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+/* Title */
+.hero-title {
+    margin-bottom: 22px;
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.hero-title span {
+    display: block;
+    color: var(--primary-color);
+}
+
+/* Description */
+.hero-description {
+    max-width: 500px;
+    margin-bottom: 30px;
+
+    color: var(--muted-color);
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+}
+
+
+/* ==================================================
+   HERO BUTTONS
+================================================== */
+
+/* Button Container */
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Primary Button */
+.hero-primary-btn {
+    padding: 13px 24px;
+
+    background-color: var(--button-primary-bg);
+    color: var(--text-on-primary);
+
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+
+    transition: var(--transition-normal);
+}
+
+.hero-primary-btn:hover {
+    background-color: var(--button-primary-hover);
+    color: var(--text-on-primary);
+    transform: translateY(-3px);
+}
+
+.hero-primary-btn i {
+    margin-left: 8px;
+}
+
+/* Secondary Button */
+.hero-secondary-btn {
+    padding: 13px 24px;
+
+    border: 1px solid var(--border-dark);
+    color: var(--primary-color);
+
+    border-radius: var(--radius-pill);
+    font-weight: 500;
+
+    transition: var(--transition-normal);
+}
+
+.hero-secondary-btn:hover {
+    background-color: var(--surface-alt);
+    color: var(--primary-dark);
+}
+
+
+/* ==================================================
+   HERO HIGHLIGHTS
+================================================== */
+
+/* Highlights Container */
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+
+    margin-top: 40px;
+}
+
+/* Individual Highlight */
+.hero-highlight {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--muted-color);
+    font-size: var(--font-size-sm);
+}
+
+.hero-highlight i {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+}
+
+
+/* ==================================================
+   HERO IMAGE
+================================================== */
+
+/* Image Container */
+.hero-image-column {
+    padding-left: 40px;
+}
+
+.hero-image-wrapper {
+    position: relative;
+}
+
+/* Main Image */
+.hero-image {
+    width: 100%;
+    height: 480px;
+
+    object-fit: cover;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Image Label */
+.hero-image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px 20px;
+
+    background-color: var(--surface-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.hero-image-label > i {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+}
+
+.hero-image-label strong,
+.hero-image-label span {
+    display: block;
+}
+
+.hero-image-label strong {
+    color: var(--heading-color);
+    font-size: var(--font-size-sm);
+}
+
+.hero-image-label span {
+    color: var(--muted-color);
+    font-size: var(--font-size-xs);
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+/* Tablets and Smaller Screens */
+@media (max-width: 991.98px) {
+
+    .hero-section {
+        padding: 65px 0;
+    }
+
+    .hero-image-column {
+        padding-left: 12px;
+        margin-top: 50px;
+    }
+
+    .hero-image {
+        height: 400px;
+    }
+
+}
+
+/* Mobile Devices */
+@media (max-width: 575.98px) {
+
+    .hero-section {
+        padding: 50px 0;
+    }
+
+    .hero-highlights {
+        gap: 14px;
+    }
+
+    .hero-image {
+        height: 320px;
+    }
+
+    .hero-image-label {
+        left: 12px;
+        bottom: 12px;
+        padding: 12px;
+    }
+
+}

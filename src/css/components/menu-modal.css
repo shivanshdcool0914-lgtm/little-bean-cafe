@@ -1,0 +1,306 @@
+
+
+/* ==================================================
+   MENU DETAILS MODAL
+================================================== */
+
+/* ==================================================
+   MODAL LAYOUT
+================================================== */
+
+#menuDetailsModal .modal-dialog {
+    max-width: 550px;
+    margin: 1.5rem auto;
+}
+
+/* Modal Content */
+.menu-modal-content {
+    overflow: hidden;
+    background-color: var(--background-color);
+    border: none;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ==================================================
+   MODAL HEADER
+================================================== */
+
+.menu-modal-content .modal-header {
+    padding: 22px 26px;
+    background-color: var(--surface-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.menu-modal-content .modal-title {
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+}
+
+.menu-modal-content .btn-close {
+    padding: 10px;
+    transition: var(--transition-fast);
+}
+
+.menu-modal-content .btn-close:hover {
+    transform: rotate(90deg);
+}
+
+/* ==================================================
+   MODAL BODY
+================================================== */
+
+.menu-modal-content .modal-body {
+    padding: 38px 30px;
+}
+
+/* Item Icon */
+.menu-modal-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 24px;
+    color: var(--primary-color);
+    background-color: var(--surface-alt);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-xl);
+    font-size: 3.3rem;
+    transition: var(--transition-normal);
+}
+
+.menu-modal-icon:hover {
+    transform: translateY(-5px);
+}
+
+/* Category */
+.menu-modal-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--secondary-dark);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Item Name */
+.menu-modal-content h3 {
+    margin-bottom: 14px;
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* ==================================================
+   MENU MODAL RATING
+================================================== */
+
+.menu-modal-rating {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 20px;
+    color: var(--rating-color);
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+}
+
+.menu-modal-rating span:last-child {
+    color: var(--muted-color);
+    font-size: var(--font-size-sm);
+}
+
+/* ==================================================
+   MENU MODAL DESCRIPTION
+================================================== */
+
+.menu-modal-content #menuModalDescription {
+    max-width: 420px;
+    margin: 0 auto 25px;
+    color: var(--muted-color);
+    font-size: var(--font-size-base);
+    line-height: 1.9;
+}
+
+/* ==================================================
+   MENU MODAL INFORMATION
+================================================== */
+
+.menu-modal-information {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+/* Information Card */
+.menu-modal-info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 20px 12px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    transition: var(--transition-normal);
+}
+
+.menu-modal-info-item:hover {
+    border-color: var(--primary-light);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Information Icon */
+.menu-modal-info-item i {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
+
+/* Information Label */
+.menu-modal-info-item span {
+    color: var(--muted-color);
+    font-size: var(--font-size-xs);
+}
+
+/* Information Value */
+.menu-modal-info-item strong {
+    color: var(--heading-color);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ==================================================
+   MENU MODAL INGREDIENTS
+================================================== */
+
+.menu-modal-ingredients {
+    margin: 28px 0 22px;
+    padding: 18px;
+    background-color: var(--surface-alt);
+    border-radius: var(--radius-md);
+}
+
+.menu-modal-ingredients h5 {
+    margin-bottom: 10px;
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+}
+
+.menu-modal-ingredients p {
+    margin-bottom: 0;
+    color: var(--muted-color);
+    font-size: var(--font-size-sm);
+    line-height: 1.8;
+}
+
+/* ==================================================
+   MENU MODAL PRICE
+================================================== */
+
+.menu-modal-price {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 10px 25px;
+    color: var(--price-color);
+    background-color: var(--success-bg);
+    border-radius: var(--radius-pill);
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+}
+
+/* ==================================================
+   MODAL FOOTER
+================================================== */
+
+.menu-modal-content .modal-footer {
+    justify-content: center;
+    padding: 18px 24px;
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}
+
+/* Footer Button */
+.menu-modal-content .modal-footer .btn {
+    min-width: 120px;
+    padding: 10px 26px;
+    color: var(--text-light);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: var(--radius-pill);
+    transition: var(--transition-normal);
+}
+
+.menu-modal-content .modal-footer .btn:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* ==================================================
+   MODAL RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 576px) {
+
+    #menuDetailsModal .modal-dialog {
+        margin: 12px;
+    }
+
+    .menu-modal-content .modal-header {
+        padding: 18px 20px;
+    }
+
+    .menu-modal-content .modal-body {
+        padding: 30px 20px;
+    }
+
+    .menu-modal-content h3 {
+        font-size: var(--font-size-xl);
+    }
+
+    .menu-modal-information {
+        gap: 10px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .menu-modal-information {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-modal-icon {
+        width: 95px;
+        height: 95px;
+        font-size: 2.8rem;
+    }
+
+}
+
+/* ==================================================
+   MODAL KEYBOARD SHORTCUTS
+================================================== */
+
+.menu-modal-content .modal-footer kbd {
+    color: var(--text-color);
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    box-shadow: none;
+    font-family: var(--font-primary);
+    font-size: var(--font-size-xs);
+}
+
+/* ------------------------------------------------------------------ */

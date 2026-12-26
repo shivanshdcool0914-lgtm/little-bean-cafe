@@ -1,0 +1,158 @@
+
+/* ==================================================
+   NAVBAR
+================================================== */
+
+#main-navbar {
+    background-color: var(--header-background);
+    box-shadow: var(--shadow-sm);
+    padding: 14px 0;
+    z-index: 1030;
+}
+
+
+/* ==================================================
+   BRAND
+================================================== */
+
+#main-navbar .navbar-brand {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+#main-navbar .navbar-brand i {
+    color: var(--accent-dark);
+    margin-right: 5px;
+}
+
+
+/* ==================================================
+   NAVIGATION LINKS
+================================================== */
+
+#main-navbar .nav-link {
+    color: var(--text-color);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    padding: 10px 14px;
+    transition: color var(--transition-fast);
+}
+
+#main-navbar .nav-link:hover,
+#main-navbar .nav-link.active {
+    color: var(--primary-color);
+}
+
+
+/* ==================================================
+   ORDER BUTTON
+================================================== */
+
+.navbar-order-btn {
+    background-color: var(--button-primary-bg);
+    color: var(--text-on-primary);
+    border-radius: var(--radius-pill);
+    padding: 10px 22px;
+    font-weight: 500;
+    transition:
+        background-color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.navbar-order-btn:hover {
+    background-color: var(--button-primary-hover);
+    color: var(--text-on-primary);
+    transform: translateY(-2px);
+}
+
+
+/* ==================================================
+   MOBILE TOGGLER
+================================================== */
+
+#main-navbar .navbar-toggler {
+    border-color: var(--border-color);
+    box-shadow: none;
+}
+
+#main-navbar .navbar-toggler:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+================================================== */
+
+@media (max-width: 991.98px) {
+
+    #main-navbar .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    #main-navbar .nav-link {
+        padding: 10px 0;
+    }
+
+    .navbar-order-btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+}
+
+
+/* ==================================================
+   SMOOTH SCROLLING
+================================================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+
+/* ==================================================
+   DARK THEME NAVBAR LINKS
+================================================== */
+
+[data-theme="dark"] #main-navbar {
+    background-color: var(--header-background);
+}
+
+[data-theme="dark"] #main-navbar .nav-link {
+    color: var(--text-color);
+}
+
+[data-theme="dark"] #main-navbar .nav-link:hover,
+[data-theme="dark"] #main-navbar .nav-link.active {
+    color: var(--accent-color);
+}
+
+[data-theme="dark"] #main-navbar .navbar-brand {
+    color: var(--heading-color);
+}
+
+/* Mobile Navbar */
+[data-theme="dark"] #main-navbar .navbar-toggler {
+    border-color: var(--border-color);
+}
+
+[data-theme="dark"] #main-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Theme Toggle Button */
+[data-theme="dark"] #theme-toggle {
+    color: var(--text-color);
+    border-color: var(--border-dark);
+}
+
+[data-theme="dark"] #theme-toggle:hover {
+    color: var(--background-color);
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}

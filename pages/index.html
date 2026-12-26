@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Meta Info -->
+    <meta charset="UTF-8">
+    <script>
+        // ==================================================
+        // BASE PATH
+        // ==================================================
+
+        const isGitHubPages = window.location.hostname.endsWith(
+            "github.io"
+        );
+
+        const basePath = isGitHubPages
+            ? "/little-bean-cafe/"
+            : "/";
+
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Welcome to Little Bean Cafe! Discover delicious coffee, fresh treats, and a cosy atmosphere.">
+    <meta name="theme-color" content="#FAF7F0">
+    <title>Little Bean Cafe | Fresh Coffee, Happy Moments</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="src/assets/icons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="src/css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top" id="main-navbar">
+
+        <div class="container">
+
+            <!-- BRAND -->
+            <a class="navbar-brand" href="/pages/index.html">
+                <i class="bi bi-cup-hot-fill"></i>
+                Little Bean Cafe
+            </a>
+
+
+            <!-- MOBILE TOGGLE -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- NAVIGATION CONTENT -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+                <!-- NAVIGATION LINKS -->
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">
+                            Our Menu
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#story">
+                            Our Story
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+
+                <button type="button" class="btn btn-outline-secondary ms-lg-3 mb-2 mb-lg-0" id="theme-toggle"
+                    aria-label="Switch to dark mode" title="Switch theme">
+                    <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+                </button>
+
+
+                <!-- NAVBAR BUTTON -->
+                <a href="#menu" class="btn navbar-order-btn ms-lg-3">
+                    <i class="bi bi-cup-hot me-1"></i>
+                    Order Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Hero section -->
+        <section class="hero-section" id="home">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6 hero-content">
+
+                        <span class="hero-badge" data-reveal>
+                            <i class="bi bi-stars"></i>
+                            Welcome to Little Bean Cafe
+                        </span>
+
+                        <h1 class="hero-title" data-reveal>
+                            A Little Coffee,
+                            <span>A Lot of Happiness.</span>
+                        </h1>
+
+                        <p class="hero-description" data-reveal>
+                            Discover your favourite coffee, enjoy freshly
+                            prepared treats, and make every moment special
+                            at your cosy neighbourhood cafe.
+                        </p>
+
+                        <div class="hero-actions" data-reveal>
+
+                            <a href="#menu" class="btn hero-primary-btn">
+                                Explore Our Menu
+                                <i class="bi bi-arrow-right"></i>
+                            </a>
+
+                            <a href="#about" class="btn hero-secondary-btn">
+                                Discover More
+                            </a>
+
+                        </div>
+
+                        <div class="hero-highlights" data-reveal>
+
+                            <div class="hero-highlight">
+                                <i class="bi bi-cup-hot"></i>
+                                <span>Fresh Coffee</span>
+                            </div>
+
+                            <div class="hero-highlight">
+                                <i class="bi bi-heart"></i>
+                                <span>Made with Love</span>
+                            </div>
+
+                            <div class="hero-highlight">
+                                <i class="bi bi-stars"></i>
+                                <span>Cosy Moments</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6 hero-image-column">
+
+                        <div class="hero-image-wrapper">
+
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                                alt="Freshly prepared coffee at Little Bean Cafe" class="hero-image">
+
+                            <div class="hero-image-label">
+                                <i class="bi bi-cup-hot-fill"></i>
+
+                                <div>
+                                    <strong>Made Fresh Daily</strong>
+                                    <span>Every cup, a little happiness.</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+                        <div class="about-visual" data-reveal>
+                            <div class="about-icon">
+                                <i class="bi bi-cup-hot-fill"></i>
+                            </div>
+
+                            <span class="about-visual-title">A Place to Feel at Home</span>
+                            <p>Good coffee. Great company. Beautiful moments.</p>
+
+                            <div class="about-decoration about-decoration-one">
+                                <i class="bi bi-heart-fill"></i>
+                            </div>
+
+                            <div class="about-decoration about-decoration-two">
+                                <i class="bi bi-stars"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 about-content">
+                        <span class="about-label" data-reveal>OUR STORY</span>
+
+                        <h2 class="about-title" data-reveal>
+                            More Than Coffee,
+                            <span>A Feeling.</span>
+                        </h2>
+
+                        <p class="about-description" data-reveal>
+                            Welcome to Little Bean Cafe, where every cup
+                            brings a little happiness. We believe that the
+                            best moments are made with freshly prepared
+                            coffee, delicious treats, and wonderful company.
+                        </p>
+
+                        <p class="about-description" data-reveal>
+                            Whether you're catching up with friends,
+                            enjoying a quiet afternoon, or simply taking
+                            a break, we're here to make your day special.
+                        </p>
+
+                        <div class="about-features" data-reveal>
+                            <div class="about-feature">
+                                <i class="bi bi-cup-hot-fill"></i>
+                                <div>
+                                    <h5>Freshly Brewed</h5>
+                                    <p>Made fresh with care.</p>
+                                </div>
+                            </div>
+
+                            <div class="about-feature">
+                                <i class="bi bi-heart-fill"></i>
+                                <div>
+                                    <h5>Made with Love</h5>
+                                    <p>Every little detail matters.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#menu" class="btn about-btn" data-reveal>
+                            Explore Our Menu
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu section -->
+        <section class="menu-section" id="menu">
+            <div class="container">
+
+                <div class="menu-heading text-center" data-reveal>
+                    <span class="menu-label">OUR MENU</span>
+                    <h2 class="menu-title">A Taste of <span>Happiness.</span></h2>
+                    <p class="menu-description">
+                        Discover freshly prepared favourites made
+                        to brighten your day.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="menu-toolbar">
+                        <div class="menu-filters" role="group" aria-label="Filter menu items">
+
+                            <button type="button" class="menu-filter-btn active" data-filter="all" aria-pressed="true">
+                                All
+                            </button>
+
+                            <button type="button" class="menu-filter-btn" data-filter="coffee" aria-pressed="false">
+                                Coffee
+                            </button>
+
+                            <button type="button" class="menu-filter-btn" data-filter="beverages" aria-pressed="false">
+                                Beverages
+                            </button>
+
+                            <button type="button" class="menu-filter-btn" data-filter="desserts" aria-pressed="false">
+                                Desserts
+                            </button>
+
+                            <button type="button" class="menu-filter-btn" data-filter="bakery" aria-pressed="false">
+                                Bakery
+                            </button>
+
+                        </div>
+
+
+                        <div class="menu-search">
+                            <i class="bi bi-search"></i>
+
+                            <input type="search" id="menu-search-input" placeholder="Search our menu..."
+                                aria-label="Search menu items">
+                        </div>
+                    </div>
+
+
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cup-hot-fill"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">COFFEE</span>
+                                <h4>Classic Cappuccino</h4>
+                                <p>Rich espresso topped with creamy steamed milk.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹149</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.9
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="beverages">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cup-straw"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">BEVERAGES</span>
+                                <h4>Chocolate Milkshake</h4>
+                                <p>A deliciously creamy chocolate treat.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹169</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.8
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cup-hot"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">COFFEE</span>
+                                <h4>Vanilla Latte</h4>
+                                <p>Smooth espresso with milk and vanilla flavour.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹159</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.7
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="desserts">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cake2-fill"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">DESSERTS</span>
+                                <h4>Chocolate Cake</h4>
+                                <p>Soft chocolate cake with a rich chocolate flavour.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹189</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.9
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="bakery">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cookie"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">BAKERY</span>
+                                <h4>Choco Chip Cookies</h4>
+                                <p>Freshly baked cookies filled with chocolate chips.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹99</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.8
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 menu-item" data-category="beverages">
+                        <div class="menu-card" data-reveal>
+                            <div class="menu-card-icon">
+                                <i class="bi bi-cup-hot-fill"></i>
+                            </div>
+                            <div class="menu-card-content">
+                                <span class="menu-category">BEVERAGES</span>
+                                <h4>Masala Chai</h4>
+                                <p>Traditional Indian tea brewed with aromatic spices.</p>
+                                <div class="menu-card-footer">
+                                    <span class="menu-price">₹79</span>
+                                    <span class="menu-rating">
+                                        <i class="bi bi-star-fill"></i> 4.9
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="menu-bottom text-center" data-reveal>
+                    <p>There's always something delicious waiting for you.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MENU DETAILS MODAL -->
+        <div class="modal fade" id="menuDetailsModal" tabindex="-1" aria-labelledby="menuModalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content menu-modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="menuModalTitle">
+                            Menu Item Details
+                        </h5>
+
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+
+                    <div class="modal-body text-center">
+
+                        <div class="menu-modal-icon" id="menuModalIcon">
+                            <i class="bi bi-cup-hot-fill"></i>
+                        </div>
+
+                        <span class="menu-modal-category" id="menuModalCategory">
+                            COFFEE
+                        </span>
+
+                        <h3 id="menuModalItemName">
+                            Classic Cappuccino
+                        </h3>
+
+                        <div class="menu-modal-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <span id="menuModalRating">4.9</span>
+                            <span>/ 5</span>
+                        </div>
+
+                        <p id="menuModalDescription">
+                            Rich espresso topped with creamy steamed milk.
+                        </p>
+
+                        <div class="menu-modal-information">
+
+                            <div class="menu-modal-info-item">
+                                <i class="bi bi-clock"></i>
+                                <span>Preparation Time</span>
+                                <strong id="menuModalTime">5-8 minutes</strong>
+                            </div>
+
+                            <div class="menu-modal-info-item">
+                                <i class="bi bi-check-circle-fill"></i>
+                                <span>Availability</span>
+                                <strong id="menuModalAvailability">Available Today</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="menu-modal-ingredients">
+                            <h5>Ingredients</h5>
+                            <p id="menuModalIngredients">
+                                Espresso • Milk • Cocoa
+                            </p>
+                        </div>
+
+                        <span class="menu-modal-price" id="menuModalPrice">
+                            ₹149
+                        </span>
+
+                    </div>
+
+
+                    <div class="modal-footer">
+                        <small class="text-muted">
+                            <i class="bi bi-keyboard"></i>
+                            Press <kbd>Backspace</kbd> or <kbd>Esc</kbd> to close
+                        </small>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            Close
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Story section -->
+        <section class="story-section" id="story">
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-5">
+                        <div class="story-visual" data-reveal>
+                            <div class="story-visual-content">
+                                <i class="bi bi-shop-window"></i>
+                                <h3>Our Little Corner</h3>
+                                <p>Where every cup has a story.</p>
+                            </div>
+
+                            <span class="story-year">EST. 2020</span>
+
+                            <div class="story-decoration">
+                                <i class="bi bi-heart-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 story-content">
+                        <span class="story-label" data-reveal>A LITTLE ABOUT US</span>
+
+                        <h2 class="story-title" data-reveal>
+                            Every Great Story
+                            <span>Starts with a Little Bean.</span>
+                        </h2>
+
+                        <p class="story-description" data-reveal>
+                            Little Bean Cafe began with a simple idea:
+                            create a welcoming place where people could
+                            enjoy great coffee and make wonderful memories.
+                        </p>
+
+                        <p class="story-description" data-reveal>
+                            What started as a love for coffee grew into
+                            a cosy neighbourhood cafe. We believe that
+                            even the smallest moments can bring the
+                            greatest happiness.
+                        </p>
+
+                        <div class="story-values" data-reveal>
+
+                            <div class="story-value">
+                                <div class="story-value-icon">
+                                    <i class="bi bi-cup-hot-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Our Passion</h5>
+                                    <p>Serving every cup with care.</p>
+                                </div>
+                            </div>
+
+                            <div class="story-value">
+                                <div class="story-value-icon">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Our Community</h5>
+                                    <p>Bringing people together.</p>
+                                </div>
+                            </div>
+
+                            <div class="story-value">
+                                <div class="story-value-icon">
+                                    <i class="bi bi-stars"></i>
+                                </div>
+                                <div>
+                                    <h5>Our Promise</h5>
+                                    <p>Making every visit special.</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+
+                <div class="contact-heading text-center" data-reveal>
+                    <span class="contact-label">GET IN TOUCH</span>
+                    <h2 class="contact-title">
+                        We'd Love to <span>Hear From You.</span>
+                    </h2>
+                    <p class="contact-description">
+                        Have a question or just want to say hello?
+                        We'd be happy to hear from you!
+                    </p>
+                </div>
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5">
+                        <div class="contact-info" data-reveal>
+
+                            <h3>Let's Connect!</h3>
+                            <p class="contact-info-description">
+                                Visit us, give us a call, or drop us a message.
+                            </p>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-geo-alt-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Our Location</h5>
+                                    <p>123 Coffee Street, Pune, India</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-telephone-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Phone Number</h5>
+                                    <p>+91 98765 43210</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-envelope-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Email Address</h5>
+                                    <p>hello@littlebeancafe.example</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">
+                                    <i class="bi bi-clock-fill"></i>
+                                </div>
+                                <div>
+                                    <h5>Opening Hours</h5>
+                                    <p>Monday - Sunday: 9:00 AM - 9:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-socials">
+                                <a data-unavailable-link aria-label="Instagram">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a data-unavailable-link aria-label="Facebook">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a data-unavailable-link aria-label="Twitter">
+                                    <i class="bi bi-twitter-x"></i>
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="contact-form-wrapper" data-reveal>
+
+                            <h3>Send Us a Message</h3>
+                            <p>Fill in the details below and say hello!</p>
+
+                            <form id="contact-form" action="https://formspree.io/f/mgayplye" method="post">
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+                                        <label for="contact-name" class="form-label">
+                                            Your Name
+                                        </label>
+                                        <input type="text" class="form-control" id="contact-name" name="name"
+                                            placeholder="Enter your name" required>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label for="contact-email" class="form-label">
+                                            Email Address
+                                        </label>
+                                        <input type="email" class="form-control" id="contact-email" name="email"
+                                            placeholder="Enter your email" required>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="contact-subject" class="form-label">
+                                            Subject
+                                        </label>
+                                        <input type="text" class="form-control" id="contact-subject" name="subject"
+                                            placeholder="What is this about?" required>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label for="contact-message" class="form-label">
+                                            Your Message
+                                        </label>
+                                        <textarea class="form-control" id="contact-message" rows="5" name="message"
+                                            placeholder="Write your message here..." required></textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <button type="submit" class="btn contact-submit-btn">
+                                            Send Message
+                                            <i class="bi bi-send-fill"></i>
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </form>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section" id="footer">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+                    <a href="#home" class="footer-brand">
+                        <i class="bi bi-cup-hot-fill"></i>
+                        Little Bean Cafe
+                    </a>
+
+                    <p class="footer-description" data-reveal>
+                        A little coffee, a lot of happiness.
+                        Bringing people together, one cup at a time.
+                    </p>
+
+                    <div class="footer-socials" data-reveal>
+                        <a data-unavailable-link aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a data-unavailable-link aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a data-unavailable-link aria-label="Twitter">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+
+                    <ul class="footer-links" data-reveal>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#story">Our Story</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Opening Hours</h5>
+
+                    <ul class="footer-hours" data-reveal>
+                        <li>
+                            <span>Monday - Friday</span>
+                            <span>9 AM - 9 PM</span>
+                        </li>
+                        <li>
+                            <span>Saturday</span>
+                            <span>9 AM - 10 PM</span>
+                        </li>
+                        <li>
+                            <span>Sunday</span>
+                            <span>10 AM - 8 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Get in Touch</h5>
+
+                    <ul class="footer-contact" data-reveal>
+                        <li>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>123 Coffee Street, Pune, India</span>
+                        </li>
+                        <li>
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>hello@littlebeancafe.example</span>
+                        </li>
+                    </ul>
+
+                    <a href="#contact" class="footer-contact-btn">
+                        Contact Us
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="current-year"></span> Little Bean Cafe.
+                    All rights reserved.
+                </p>
+
+                <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+                    <i class="bi bi-arrow-up"></i>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script type="module" src="src/js/script.js"></script>
+
+
+    <!-- Notification Container -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" id="notification-container" aria-live="polite"
+        aria-atomic="true">
+    </div>
+
+
+    <div class="modal fade" id="linkUnavailableModal" tabindex="-1" aria-labelledby="linkUnavailableModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="linkUnavailableModalLabel">
+                        <i class="bi bi-link-45deg me-2"></i>
+                        Link Not Available
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <i class="bi bi-exclamation-circle display-3"></i>
+
+                    <p class="mt-3 mb-0">
+                        This link is currently unavailable.
+                        Please check back later!
+                    </p>
+
+                </div>
+
+                <div class="modal-footer justify-content-center">
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

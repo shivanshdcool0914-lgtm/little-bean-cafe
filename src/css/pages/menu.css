@@ -1,0 +1,290 @@
+/* ==================================================
+   IMPORTS
+================================================== */
+
+@import url(../components/menu-modal.css);
+
+/* ==================================================
+   MENU SECTION
+================================================== */
+
+.menu-section {
+    padding: 100px 0;
+    background-color: var(--background-color);
+}
+
+/* Menu Heading */
+
+.menu-heading {
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.menu-label {
+    color: var(--primary-color);
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.menu-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    color: var(--heading-color);
+    margin: 15px 0;
+}
+
+.menu-title span {
+    color: var(--primary-color);
+}
+
+.menu-description {
+    color: var(--muted-color);
+    line-height: 1.8;
+}
+
+/* Menu Cards */
+
+.menu-card {
+    height: 100%;
+    padding: 30px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition-normal);
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary-light);
+}
+
+/* Menu Card Icon */
+
+.menu-card-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--surface-alt);
+    color: var(--primary-color);
+    border-radius: var(--radius-md);
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+/* Menu Card Content */
+
+.menu-category {
+    color: var(--secondary-dark);
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.menu-card h4 {
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.menu-card-content > p {
+    color: var(--muted-color);
+    font-size: var(--font-size-sm);
+    line-height: 1.7;
+    min-height: 48px;
+}
+
+/* Menu Card Footer */
+
+.menu-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-color);
+}
+
+.menu-price {
+    color: var(--price-color);
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+}
+
+.menu-rating {
+    color: var(--rating-color);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+/* Menu Bottom */
+
+.menu-bottom {
+    margin-top: 45px;
+    color: var(--muted-color);
+    font-style: italic;
+}
+
+/* Responsive Design */
+
+@media (max-width: 575.98px) {
+    .menu-section {
+        padding: 65px 0;
+    }
+
+    .menu-card {
+        padding: 25px;
+    }
+}
+
+/* ==================================================
+   MENU FILTERS
+================================================== */
+
+/* Filter Container */
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 35px 0 40px;
+}
+
+/* Filter Buttons */
+.menu-filter-btn {
+    padding: 10px 22px;
+    color: var(--primary-color);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition-normal);
+}
+
+/* Hover State */
+.menu-filter-btn:hover {
+    color: var(--text-light);
+    background-color: var(--primary-light);
+    border-color: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+/* Active State */
+.menu-filter-btn.active {
+    color: var(--text-light);
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Focus State */
+.menu-filter-btn:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+
+/* Hidden Menu Items */
+.menu-item[hidden] {
+    display: none !important;
+}
+
+
+
+/* ==================================================
+   MENU TOOLBAR
+================================================== */
+
+.menu-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin: 35px 0 40px;
+}
+
+/* ==================================================
+   MENU FILTERS
+================================================== */
+
+.menu-filters {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    flex: 1;
+}
+
+/* ==================================================
+   MENU SEARCH
+================================================== */
+
+.menu-search {
+    position: relative;
+    flex: 0 1 350px;
+    height: 55px;
+    margin: 0;
+}
+
+.menu-search i {
+    position: absolute;
+    top: 50%;
+    left: 18px;
+    transform: translateY(-50%);
+    color: var(--muted-color);
+    font-size: 1.1rem;
+    pointer-events: none;
+}
+
+.menu-search input {
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 14px 18px 14px 48px;
+    color: var(--text-color);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-sm);
+    outline: none;
+    transition: var(--transition-normal);
+}
+
+.menu-search input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(111, 78, 55, 0.12);
+}
+
+/* ==================================================
+   RESPONSIVE TOOLBAR
+================================================== */
+
+@media (max-width: 992px) {
+    .menu-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu-filters {
+        justify-content: center;
+    }
+
+    .menu-search {
+        flex: none;
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+}

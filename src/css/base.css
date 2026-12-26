@@ -1,0 +1,215 @@
+
+/* ==================================================
+   CSS RESET
+================================================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   HTML & BODY
+================================================== */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ==================================================
+   SCROLLSPY
+================================================== */
+
+body {
+    position: relative;
+}
+
+html {
+    scroll-padding-top: 80px;
+}
+
+/* ==================================================
+   TYPOGRAPHY
+================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--heading-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+small {
+    font-size: var(--font-size-sm);
+}
+
+strong,
+b {
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   LINKS
+================================================== */
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+a:hover {
+    color: var(--link-hover-color);
+}
+
+
+/* ==================================================
+   BUTTONS
+================================================== */
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+
+/* ==================================================
+   IMAGES & MEDIA
+================================================== */
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+
+/* ==================================================
+   FORMS
+================================================== */
+
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+input,
+textarea,
+select,
+button {
+    outline-offset: 3px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* ==================================================
+   LISTS
+================================================== */
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* ==================================================
+   TABLES
+================================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+/* ==================================================
+   SELECTION
+================================================== */
+
+::selection {
+    background-color: var(--selection-color);
+    color: var(--selection-text);
+}
+
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+
+
+
+/* ==================================================
+   SCROLLBAR
+================================================== */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--background-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--primary-light);
+    border: 2px solid var(--background-color);
+    border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--primary-dark);
+}
+
+
+/* Firefox */
+html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-light) var(--background-color);
+}

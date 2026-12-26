@@ -1,0 +1,25 @@
+/* ==================================================
+   IMPORTS
+================================================== */
+@import url(./base.css);
+@import url(./var.css);
+
+/* Pages */
+@import url(./pages/hero.css);
+@import url(./pages/about.css);
+@import url(./pages/menu.css);
+@import url(./pages/story.css);
+@import url(./pages/contact.css);
+
+/* Components */
+@import url(./components/navbar.css);
+@import url(./components/notifications.css);
+@import url(./components/footer.css);
+
+/* Animations */
+@import url(./scroll-reveal.css);
+
+/* Themes */
+@import url("./theme.css");
+
+/* ------------------------------------------------- */

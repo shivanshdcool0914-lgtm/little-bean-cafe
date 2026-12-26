@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Bean Cafe</title>
+
+    <script>
+        // ==================================================
+        // GITHUB PAGES BASE PATH
+        // ==================================================
+
+        const repositoryName = "little-bean-cafe";
+        const isGitHubPages = window.location.hostname.endsWith(
+            "github.io"
+        );
+
+        const basePath = isGitHubPages
+            ? `/${encodeURIComponent(repositoryName)}/`
+            : "/";
+
+        // ==================================================
+        // REDIRECT
+        // ==================================================
+
+        window.location.replace(
+            `${basePath}pages/index.html`
+        );
+    </script>
+</head>
+
+<body>
+
+    <p>
+        Redirecting to Little Bean Cafe...
+
+        <a href="pages/index.html">
+            Click here if you are not redirected.
+        </a>
+    </p>
+
+</body>
+
+</html>
