@@ -38,42 +38,44 @@
     line-height: 1.8;
 }
 
-/* Contact Information */
-
-
 /* ==================================================
    CONTACT INFO
 ================================================== */
 
 .contact-info {
-    color: #FFFFFF;
+    color: var(--text-light);
+    height: 100%;
+    padding: 35px;
+    background-color: var(--primary-color);
+    border-radius: var(--radius-lg);
 }
 
 .contact-info h3,
 .contact-info h5 {
-    color: #FFFFFF;
+    color: var(--text-light);
 }
 
 .contact-info-description,
 .contact-info-item p {
-    color: #F3EDE3;
+    color: var(--muted-color);
 }
 
 /* CONTACT INFO ICONS */
 
 .contact-info-icon {
-    color: #FFFFFF;
+    color: var(--primary-color);
 }
 
 /* SOCIAL ICONS */
 
 .contact-socials a {
-    color: #FFFFFF;
+    color: var(--primary-color);
 }
 
 .contact-socials a:hover {
-    color: var(--accent-light);
+    color: var(--accent-dark);
 }
+
 
 
 .contact-info h3,
