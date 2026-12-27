@@ -74,6 +74,10 @@ The website is designed for GitHub Pages deployment.
 
 GitHub Pages hosts the static HTML, CSS and JavaScript files. Flask is used for local development and is not executed by GitHub Pages.
 
+## Note
+
+All the address and email in this website does not exist.
+
 ## 📄 License
 
 No license has been specified yet.
